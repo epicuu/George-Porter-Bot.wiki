@@ -1,5 +1,3 @@
-# Default Commands
-
 - .ping
   - Responds with "Pong!"
 - .gaming
